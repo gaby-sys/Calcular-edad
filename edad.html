@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de edad</title>
+    <link rel="stylesheet" href="nombre.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Calculadora de edad</h1>
+    <p id="resultado">Cargando...</p>
+</div>
+
+<script>
+    let nombre = prompt("¿Cuál es tu nombre?");
+    let nacimiento = prompt("¿En qué año naciste?");
+    nacimiento = parseInt(nacimiento);
+
+    let añoActual = 2025;
+    let edad = añoActual - nacimiento;
+
+    document.getElementById("resultado").textContent =
+        `Hola, ${nombre}. Tienes ${edad} años.`;
+</script>
+
+</body>
+</html>
